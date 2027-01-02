@@ -4,10 +4,10 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready
+**Status:** done
 
-- [ ] One documented command runs the app locally
-- [ ] The placeholder page shows a value read from the local database through the API
-- [ ] Database changes are made by migrations that can be applied to an empty database
-- [ ] The app type-checks and builds
-- [ ] The README says how to install, run and apply migrations
+- [x] One documented command runs the app locally
+- [x] The placeholder page shows a value read from the local database through the API
+- [x] Database changes are made by migrations that can be applied to an empty database
+- [x] The app type-checks and builds
+- [x] The README says how to install, run and apply migrations
